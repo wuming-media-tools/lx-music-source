@@ -81,8 +81,8 @@
       "last_status": "可用"
     },
     "api.xcvts.cn": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "api.xinghai-backend.cn": {
       "consecutive_failures": 2,
@@ -149,7 +149,7 @@
       "last_status": "异常"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "last_status": "异常"
     },
     "m-api.ceseet.me": {
@@ -283,7 +283,7 @@
     "flower": "失效",
     "grass": "失效",
     "helloworld": "可用",
-    "huanyin": "异常",
+    "huanyin": "可用",
     "huibq": "异常",
     "hyw": "可用",
     "ikun": "失效",
@@ -294,5 +294,5 @@
     "xinghai": "可用",
     "yuningxi": "可用"
   },
-  "updated_at": "2026-12-05 07:38"
+  "updated_at": "2026-12-06 06:54"
 }
