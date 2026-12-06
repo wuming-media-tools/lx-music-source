@@ -150,7 +150,7 @@
     },
     "lxmusicapi.onrender.com": {
       "consecutive_failures": 0,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "m-api.ceseet.me": {
       "consecutive_failures": 0,
@@ -284,7 +284,7 @@
     "grass": "失效",
     "helloworld": "可用",
     "huanyin": "可用",
-    "huibq": "异常",
+    "huibq": "可用",
     "hyw": "可用",
     "ikun": "失效",
     "jiexiang": "可用",
@@ -294,5 +294,5 @@
     "xinghai": "可用",
     "yuningxi": "可用"
   },
-  "updated_at": "2026-12-06 06:54"
+  "updated_at": "2026-12-07 07:03"
 }
