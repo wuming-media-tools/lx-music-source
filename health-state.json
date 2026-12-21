@@ -2,7 +2,7 @@
   "hosts": {
     "103.79.184.97": {
       "consecutive_failures": 0,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "13413.kstore.vip": {
       "consecutive_failures": 0,
@@ -34,7 +34,7 @@
     },
     "api.bugpk.com": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "api.canxiang.cn": {
       "consecutive_failures": 2,
@@ -66,7 +66,7 @@
     },
     "api.music.lerd.dpdns.org": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "api.nki.pw": {
       "consecutive_failures": 0,
@@ -222,7 +222,7 @@
     },
     "source.shiqianjiang.cn": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "t.me": {
       "consecutive_failures": 0,
@@ -288,11 +288,11 @@
     "hyw": "可用",
     "ikun": "失效",
     "jiexiang": "可用",
-    "juhe": "可用",
+    "juhe": "异常",
     "lx": "可用",
     "qdy": "可用",
     "xinghai": "异常",
     "yuningxi": "可用"
   },
-  "updated_at": "2026-12-21 04:25"
+  "updated_at": "2026-12-22 07:25"
 }
