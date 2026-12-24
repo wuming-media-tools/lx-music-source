@@ -129,8 +129,8 @@
       "last_status": "可用"
     },
     "gitee.com": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "github.com": {
       "consecutive_failures": 0,
@@ -149,8 +149,8 @@
       "last_status": "异常"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 2,
+      "last_status": "失效"
     },
     "m-api.ceseet.me": {
       "consecutive_failures": 0,
@@ -197,7 +197,7 @@
       "last_status": "可用"
     },
     "musicapi.haitangw.net": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "last_status": "异常"
     },
     "musicserver.haitangw.cc": {
@@ -284,7 +284,7 @@
     "grass": "失效",
     "helloworld": "可用",
     "huanyin": "可用",
-    "huibq": "异常",
+    "huibq": "失效",
     "hyw": "可用",
     "ikun": "失效",
     "jiexiang": "可用",
@@ -294,5 +294,5 @@
     "xinghai": "可用",
     "yuningxi": "可用"
   },
-  "updated_at": "2026-12-24 05:48"
+  "updated_at": "2026-12-25 05:48"
 }
